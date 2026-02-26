@@ -31,6 +31,18 @@ plugins {
 
 description = "Cache"
 
+repositories {
+    maven {
+        url = uri("https://repo.runelite.net")
+    }
+    maven(url = "https://rl211.jire.org") {
+        content {
+            includeModule("net.runelite.rs", "vanilla")
+            includeModule("net.runelite.rs", "vanilla-211")
+        }
+    }
+}
+
 dependencies {
     annotationProcessor(group = "org.projectlombok", name = "lombok", version = ProjectVersions.lombokVersion)
 

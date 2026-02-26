@@ -35,6 +35,15 @@ configurations {
     testImplementation.get().extendsFrom(deobjars)
 }
 
+repositories {
+    maven(url = "https://rl211.jire.org") {
+        content {
+            includeModule("net.runelite.rs", "vanilla")
+            includeModule("net.runelite.rs", "vanilla-211")
+        }
+    }
+}
+
 dependencies {
     deobjars(group = "net.runelite.rs", name = "vanilla", version = ProjectVersions.rsversion.toString())
     deobjars(project(":runescape-client"))

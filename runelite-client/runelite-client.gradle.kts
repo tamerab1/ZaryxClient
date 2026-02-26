@@ -24,9 +24,8 @@
  */
 
 import org.apache.tools.ant.filters.ReplaceTokens
-import java.nio.file.FileSystems
 import java.text.SimpleDateFormat
-import java.util.Date
+import java.util.*
 
 plugins {
     id("com.github.johnrengelman.shadow") version "7.1.2"
@@ -39,6 +38,12 @@ plugins {
 repositories {
     maven {
         url = uri("https://repo.runelite.net")
+    }
+    maven(url = "https://rl211.jire.org") {
+        content {
+            includeModule("net.runelite.rs", "vanilla")
+            includeModule("net.runelite.rs", "vanilla-211")
+        }
     }
 }
 

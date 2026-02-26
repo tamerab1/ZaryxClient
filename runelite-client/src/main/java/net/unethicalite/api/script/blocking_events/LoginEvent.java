@@ -163,7 +163,7 @@ public class LoginEvent extends BlockingEvent
 		INVALID_CREDENTIALS(3, "Invalid credentials.", "", ""),
 		ACCOUNT_DISABLED(4, "Your account has been disabled.", "Please visit the support page for assistance.", ""),
 		ACCOUNT_NOT_LOGGED_OUT(5, "Your account has not logged out from its last", "session or the server is too busy right now.", "Please try again in a few minutes."),
-		RUNESCAPE_UPDATE(6, "RuneScape has been updated!", "Please reload this page.", ""),
+		RUNESCAPE_UPDATE(6, "RuneScape has been 	updated!", "Please reload this page.", ""),
 		WORLD_FULL(7, "This world is full.", "Please use a different world.", ""),
 		LOGIN_SERVER_OFFLINE(8, "Unable to connect.", "Login server offline.", ""),
 		LOGIN_LIMIT(9, "Login limit exceeded.", "Too many connections from your address.", ""),
